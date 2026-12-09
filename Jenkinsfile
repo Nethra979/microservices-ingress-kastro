@@ -2,9 +2,9 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_HUB_REPO = 'kastrov/techsolutions-app'
+        DOCKER_HUB_REPO = 'kkfunda123/techsolutions-app'
         K8S_CLUSTER_NAME = 'kastro-cluster'
-        AWS_REGION = 'us-east-1'
+        AWS_REGION = 'ap-southeast-2'
         NAMESPACE = 'default'
         APP_NAME = 'techsolutions'
     }
