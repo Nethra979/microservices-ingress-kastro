@@ -12,10 +12,10 @@ metadata:
 spec:
   tls:
   - hosts:
-    - techsolutions.yourdomain.com
+    - devops-hub.in
     secretName: techsolutions-tls
   rules:
-  - host: techsolutions.yourdomain.com
+  - host: devops-hub.in
     http:
       paths:
       - path: /(.*)
